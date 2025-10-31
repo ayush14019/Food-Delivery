@@ -327,6 +327,7 @@ This project demonstrates:
 
 **Built with ❤️ using React, Redux Toolkit & Parcel**
 
-[🐛 Report Bug](https://github.com/yourusername/food-delivery/issues) • [✨ Request Feature](https://github.com/yourusername/food-delivery/issues)
+[🐛 Report Bug](https://github.com/ayush14019/food-delivery/issues) 
+• [✨ Request Feature](https://github.com/ayush14019/food-delivery/issues)
 
 </div>
